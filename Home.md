@@ -34,3 +34,7 @@ And at config file, you need to set the property **refreshPluginType** providing
 ```
 
 That way every minute on '00' seconds, the plugin will be invoked and it can then retreive properties from final storage place. Any new value set on any property will be handled by **DynamicConfigurationSection** class.
+
+## Plugins
+
+For while we have just one plugin implemented by VTEX, that is [Aerospike Plugin](https://github.com/vtex/CSharp-DynamicSection-Plugin-Aerospike). Soon we hope to finish AWS S3 plugin too.
