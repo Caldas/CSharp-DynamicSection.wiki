@@ -1,0 +1,1 @@
+If you are facing problems or have questions fell free to use our [issues page](/vtex/CSharp-DynamicSection/issues/new)
