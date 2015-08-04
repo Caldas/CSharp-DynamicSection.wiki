@@ -1,4 +1,4 @@
-Welcome to the CSharp-DynamicSection wiki!
+Welcome to the C# DynamicSection wiki!
 
 ## About the project
 
